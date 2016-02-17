@@ -4,6 +4,10 @@ branch contains Linux extensions
 to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
 
+Documented Linux/GNU extensions:
+* PT_GNU_EH_FRAME
+* STT_GNU_IFUNC
+
 Poorly documented Linux/GNU extensions:
 * PT_GNU_STACK
 * PT_GNU_RELRO
