@@ -3,3 +3,23 @@ branch contains Linux extensions
 ([forum](https://groups.google.com/forum/#!forum/linux-abi))
 to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
+
+Poorly documented Linux/GNU extensions:
+* PT_GNU_STACK
+* PT_GNU_RELRO
+* SHT_GNU_INCREMENTAL_INPUTS
+* SHT_GNU_ATTRIBUTES
+* SHT_GNU_HASH
+* SHT_GNU_LIBLIST
+* SHT_GNU_verdef
+* SHT_GNU_verneed
+* SHT_GNU_versym
+* STB_GNU_UNIQUE
+* DT_GNU_PRELINKED
+* DT_GNU_CONFLICTSZ
+* DT_GNU_LIBLISTSZ
+* DT_GNU_HASH
+* DT_GNU_CONFLICT
+* DT_GNU_LIBLIST
+* .note.ABI-tag
+* .note.GNU-stack
