@@ -25,5 +25,7 @@ Poorly documented Linux/GNU extensions:
 * DT_GNU_HASH
 * DT_GNU_CONFLICT
 * DT_GNU_LIBLIST
+* DT_RELCOUNT
+* DT_RELACOUNT
 * .note.ABI-tag
 * .note.GNU-stack
