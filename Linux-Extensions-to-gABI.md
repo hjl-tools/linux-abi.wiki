@@ -27,5 +27,13 @@ Poorly documented Linux/GNU extensions:
 * DT_GNU_LIBLIST
 * DT_RELCOUNT
 * DT_RELACOUNT
+* .eh_frame_hdr
+* .gnu_debugdata
+* .gnu_debuglink
+* .gnu.version
+* .gnu.version_r
+* .jcr
 * .note.ABI-tag
 * .note.GNU-stack
+* .note.gnu.build-id
+* .rela.dyn/.rel.dyn
