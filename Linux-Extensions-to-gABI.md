@@ -5,8 +5,9 @@ to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
 
 Documented Linux/GNU extensions:
-* PT_GNU_EH_FRAME
+* PT_GNU_EH_FRAME and .eh_frame_hdr section
 * STT_GNU_IFUNC
+* .note.gnu.build-id section and NT_GNU_BUILD_ID
 
 Poorly documented Linux/GNU extensions:
 * PT_GNU_STACK
@@ -34,5 +35,4 @@ Poorly documented Linux/GNU extensions:
 * .jcr
 * .note.ABI-tag
 * .note.GNU-stack
-* .note.gnu.build-id
 * .rela.dyn/.rel.dyn
