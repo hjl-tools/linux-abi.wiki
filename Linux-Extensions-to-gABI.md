@@ -3,6 +3,7 @@ branch contains Linux extensions
 ([forum](https://groups.google.com/forum/#!forum/linux-abi))
 to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
+* The .note.gnu.property section draft can be downloaded from [here](property-draft.pdf).
 
 Documented Linux/GNU extensions:
 * PT_GNU_EH_FRAME and .eh_frame_hdr section
