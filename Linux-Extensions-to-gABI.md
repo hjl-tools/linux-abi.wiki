@@ -5,7 +5,6 @@ to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
 * The .note.gnu.property section draft with
    - NT_GNU_PROPERTY_NO_COPY_ON_PROTECTED
-
 can be downloaded from [here](property-draft.pdf).
 
 Documented Linux/GNU extensions:
