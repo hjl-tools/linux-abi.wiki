@@ -3,7 +3,7 @@ branch contains Linux extensions
 ([forum](https://groups.google.com/forum/#!forum/linux-abi))
 to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
-* The .note.gnu.property section draft can be downloaded from
+* The .note.gnu.property.0 section draft can be downloaded from
 [here](property-draft.pdf) with program properties:
    - NT_GNU_PROPERTY_STACK_SIZE
    - NT_GNU_PROPERTY_NO_COPY_ON_PROTECTED
