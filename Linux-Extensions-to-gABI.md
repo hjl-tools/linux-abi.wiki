@@ -6,8 +6,8 @@ to Generic System V Application Binary Interface (gABI).
 * The .note.gnu.property.0 section draft can be downloaded from
 [here](property-draft.pdf) with program properties:
    - NT_GNU_PROPERTY_STACK_SIZE
-   - NT_GNU_PROPERTY_GCC_LTO_OPTIONS
    - NT_GNU_PROPERTY_NO_COPY_ON_PROTECTED
+   - NT_GNU_PROPERTY_GCC_LTO_OPTIONS
 
 Documented Linux/GNU extensions:
 * PT_GNU_EH_FRAME and .eh_frame_hdr section
