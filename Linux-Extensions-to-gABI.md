@@ -3,15 +3,12 @@ branch contains Linux extensions
 ([forum](https://groups.google.com/forum/#!forum/linux-abi))
 to Generic System V Application Binary Interface (gABI).
 * The Linux gABI extension draft can be downloaded from [here](linux-abi-draft.pdf).
-* The .note.gnu.property section draft can be downloaded from
-[here](property-draft.pdf) with program properties:
-   - GNU_PROPERTY_STACK_SIZE
-   - GNU_PROPERTY_NO_COPY_ON_PROTECTED
 
 Documented Linux/GNU extensions:
 * PT_GNU_EH_FRAME and .eh_frame_hdr section
 * STT_GNU_IFUNC
 * .note.gnu.build-id section and NT_GNU_BUILD_ID
+* .note.gnu.property section and NT_GNU_PROPERTY_TYPE_0
 
 Poorly documented Linux/GNU extensions:
 * PT_GNU_STACK
