@@ -9,6 +9,7 @@ Documented Linux/GNU extensions:
 * STT_GNU_IFUNC
 * .note.gnu.build-id section and NT_GNU_BUILD_ID
 * .note.gnu.property section and NT_GNU_PROPERTY_TYPE_0
+* Alignment of .note.ABI-tag and .note.gnu.build-id sections
 
 Poorly documented Linux/GNU extensions:
 * PT_GNU_STACK
